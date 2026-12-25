@@ -80,7 +80,7 @@ Mount Zion College of Engineering and Technology
 
 - **Email:** santhoshpanneer03@gmail.com
 
-👉 **[Sponsor me on GitHub](https://github.com/sponsors/santhoshh-maax)**
+👉 **[Sponsor me on GitHub](https://github.com/sponsors/Santhosh-PS22)**
 
 ---
 
