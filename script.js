@@ -462,7 +462,7 @@
       patterns: [/road bot/i, /rover/i, /pothole/i, /yolo/i, /realsense/i],
       answer: "🤖 <strong>Road Bot — AI Powered Autonomous Rover</strong><br>An autonomous rover built to detect and repair potholes in real time using YOLOv8, Intel RealSense depth sensing, and a custom concrete screw-conveyor mixing mechanism.",
       actions: [
-        { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/santhoshh-maax/RoadBot_Autonomus_Rover.git' },
+        { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/Santhosh-PS22/RoadBot_Autonomus_Rover.git' },
         { text: '▶ Watch Video', type: 'link', url: 'https://youtu.be/7h7qQ3mTSSQ' }
       ]
     },
@@ -470,7 +470,7 @@
       patterns: [/microcontroller\s*ai\s*lab/i, /ai\s*lab/i, /microcontroller/i, /virtual\s*circuit/i, /circuit\s*lab/i, /circuit\s*validation/i, /electronics\s*learning/i, /arduino\s*(uno|r3)?/i, /esp32.*circuit/i, /ai\s*tutor/i, /claude\s*api/i],
       answer: "⚡ <strong>Microcontroller AI Lab – An AI-Powered Electronics Learning Platform</strong><br>A browser-based AI-powered virtual circuit lab for Arduino Uno R3 and ESP32 built using HTML, CSS, JavaScript, Node.js, Express.js, and the Anthropic Claude API. It features drag-and-drop components, real-time circuit validation, code generation, browser-based simulation, and an interactive AI tutor for electronics learning.",
       actions: [
-        { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/santhoshh-maax/Full-Stack-AI-BootCamp.git' },
+        { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/Santhosh-PS22/Full-Stack-AI-BootCamp.git' },
         { text: '▶ Watch Video', type: 'link', url: 'https://youtu.be/yTohtDaPciE' },
         { text: '🚀 View in Projects', type: 'scroll', target: '#project-ai-lab' }
       ]
@@ -479,7 +479,7 @@
       patterns: [/rag/i, /retrieval/i, /mongodb/i, /ollama/i, /gemma/i, /langchain/i, /fastapi/i],
       answer: "⚡ <strong>RAG Chatbot</strong><br>Built using MongoDB Atlas Vector Search, Ollama (Gemma 3), LangChain, and FastAPI. It performs context-aware document retrieval and local LLM response streaming.",
         actions: [
-          { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/santhoshh-maax/RAG-Application.git' },
+          { text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/Santhosh-PS22/RAG-Application.git' },
           { text: '▶ Watch Video', type: 'link', url: 'https://youtu.be/7lTqPjjjvEs' }
         ]
     },
@@ -491,17 +491,17 @@
     {
       patterns: [/smart toilet/i, /esp32/i, /telegram bot/i],
       answer: "🚽 <strong>Smart Toilet Monitoring System</strong><br>An ESP32 IoT system that automates sanitation with PIR/Ultrasonic sensors, humidity control, gas leak detection, and Telegram bot alerts.",
-      actions: [{ text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/santhoshh-maax/Smart-Toilet.git' }]
+      actions: [{ text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/Santhosh-PS22/Smart-Toilet.git' }]
     },
     {
       patterns: [/gesture/i, /mediapipe/i, /opencv/i, /led/i],
       answer: "🖐️ <strong>Gesture Controlled LED System</strong><br>Real-time touchless LED control using OpenCV, MediaPipe, webcam hand gesture recognition, and serial communication with ESP32.",
-      actions: [{ text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/santhoshh-maax/Guester-controller.git' }]
+      actions: [{ text: '💻 GitHub Repo', type: 'link', url: 'https://github.com/Santhosh-PS22/Guester-controller.git' }]
     },
     {
       patterns: [/todo/i, /lah/i, /task app/i],
       answer: "📱 <strong>Todo's Lah</strong><br>A cross-platform task reminder app built with Flutter and Dart, featuring local persistence, scheduled notifications, dynamic theme support, and automated GitHub Actions APK builds.",
-      actions: [{ text: '📥 Download App', type: 'link', url: 'https://santhoshh-maax.github.io/todo-s-lah-v1/' }]
+      actions: [{ text: '📥 Download App', type: 'link', url: 'https://Santhosh-PS22.github.io/todo-s-lah-v1/' }]
     },
     {
       patterns: [/plant/i, /watering/i, /twilio/i, /sms/i, /soil/i],
@@ -543,7 +543,7 @@
     },
     {
       patterns: [/email/i, /mail/i, /gmail/i, /phone|number/i, /contact/i, /reach/i, /hire/i, /linkedin/i, /github/i, /instagram/i],
-      answer: "📩 <strong>Contact Santhosh:</strong><br>📍 Location: Singapore 560321 (<a href='https://maps.app.goo.gl/TPyzFZSHfYwwRetH7' target='_blank'>View on Google Maps</a>)<br>📧 Email: <a href='mailto:santhoshpanneer03@gmail.com'>santhoshpanneer03@gmail.com</a><br>🔗 LinkedIn: <a href='https://www.linkedin.com/in/santhosh-panneer-selvam-547721358/' target='_blank'>Santhosh Panneer Selvam</a><br>💻 GitHub: <a href='https://github.com/santhoshh-maax' target='_blank'>santhoshh-maax</a><br>📸 Instagram: @santhosh_ps22",
+      answer: "📩 <strong>Contact Santhosh:</strong><br>📍 Location: Singapore 560321 (<a href='https://maps.app.goo.gl/TPyzFZSHfYwwRetH7' target='_blank'>View on Google Maps</a>)<br>📧 Email: <a href='mailto:santhoshpanneer03@gmail.com'>santhoshpanneer03@gmail.com</a><br>🔗 LinkedIn: <a href='https://www.linkedin.com/in/santhosh-panneer-selvam-547721358/' target='_blank'>Santhosh Panneer Selvam</a><br>💻 GitHub: <a href='https://github.com/Santhosh-PS22' target='_blank'>Santhosh-PS22</a><br>📸 Instagram: @santhosh_ps22",
       actions: [
         { text: '📩 Open Contact Form', type: 'scroll', target: '#contact' },
         { text: '🗺️ Open Google Maps', type: 'link', url: 'https://maps.app.goo.gl/TPyzFZSHfYwwRetH7' }
