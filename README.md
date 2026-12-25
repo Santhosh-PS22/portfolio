@@ -3,7 +3,7 @@
 
 Personal portfolio website for **Santhosh Panneer Selvam** — B.E. Computer Science & Engineering student and Robotics & Automation enthusiast. Built as a single-page site showcasing projects, academic achievements, certifications, and contact details.
 
-🔗 **Live site:** https://santhoshh-maax.github.io/portfolio/
+🔗 **Live site:** https://Santhosh-PS22.github.io/portfolio/
 
 ## Features
 
